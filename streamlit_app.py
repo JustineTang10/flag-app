@@ -6,7 +6,7 @@ load_dotenv()
 
 st.title("Flag Locator")
 st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
+    "testing"
 )
 
 uploaded_file = st.file_uploader("Upload a flag", type=["jpg", "jpeg", "png"])
