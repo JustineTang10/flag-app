@@ -33,7 +33,7 @@ def embed(path):
 
 st.title("Flag Locator")
 st.write(
-    "Upload a flag and see the model's guess as to where in the world it is most likely from."
+    "Upload a flag, whether real-life or a proposed design, and see the model's guess as to where in the world it is most likely from."
 )
 
 uploaded_file = st.file_uploader("Upload a flag", type=["jpg", "jpeg", "png"])
