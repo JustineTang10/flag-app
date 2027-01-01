@@ -66,4 +66,4 @@ def predict_image(path):
 if uploaded_file is not None:
     coordinates = predict_image(uploaded_file)
     coordinates_dict = {'lat': [coordinates[0]], 'lon': [coordinates[1]]}
-    st.map(coordinates_dict, zoom=4)
+    st.map(coordinates_dict, zoom=4, size=10000, color="#0026ff")
