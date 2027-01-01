@@ -1,25 +1,5 @@
-# 🎈 Blank app template
+# Flag Locator
 
-A simple Streamlit app template for you to modify!
+A simple Streamlit app that takes in a flag and sends it to a model trained via scikit-learn that guesses where in the world it is most likely from.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-1. Sync the dependencies
-
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://flag-app.streamlit.app/)
